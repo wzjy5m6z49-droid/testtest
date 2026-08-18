@@ -1,0 +1,10 @@
+<script>
+fetch("/_api/web/currentuser", {
+  headers: {
+    "Accept": "application/json;odata=nometadata"
+  }
+})
+.then(r => r.json())
+.then(x => document.body.innerText = x.Title)
+.catch(e => document.body.innerText = e);
+</script>
